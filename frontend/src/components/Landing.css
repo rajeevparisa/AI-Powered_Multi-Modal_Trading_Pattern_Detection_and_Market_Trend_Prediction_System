@@ -1,0 +1,62 @@
+.landing {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.landing spline-viewer {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  transform: translateX(-10%);
+}
+
+.landing-hero {
+  position: absolute;
+  top: 40%;
+  left: 85%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.landing-title {
+  margin: 0;
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(1.85rem, 4.5vw, 3.25rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: rgba(255, 255, 255, 0.98);
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.6), 0 0 40px rgba(99, 102, 241, 0.15);
+  line-height: 1.25;
+  text-align: center;
+}
+
+.landing-title .landing-title-line {
+  display: block;
+  white-space: nowrap;
+}
+
+.landing-continue {
+  padding: 16px 32px;
+  font-size: 1.15rem;
+  border-radius: 14px;
+  font-weight: 700;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(0, 0, 0, 0.4);
+  color: #fff;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.landing-continue:hover {
+  background: rgba(0, 0, 0, 0.6);
+  transform: translateY(-1px);
+}

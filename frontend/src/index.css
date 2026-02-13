@@ -1,0 +1,104 @@
+/* ---------------------------------------------
+   Base reset + modern design tokens
+   --------------------------------------------- */
+:root {
+  color-scheme: light;
+
+  /* Typography */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial,
+    "Noto Sans", "Liberation Sans", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+  --space-9: 56px;
+
+  /* Radius + shadows */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06), 0 1px 1px rgba(16, 24, 40, 0.04);
+  --shadow-md: 0 10px 30px rgba(16, 24, 40, 0.10);
+  --shadow-lg: 0 18px 50px rgba(16, 24, 40, 0.16);
+
+  /* Colors (neutral + brand) */
+  --bg: #0b1020;
+  --surface: rgba(255, 255, 255, 0.92);
+  --surface-strong: #ffffff;
+  --text: #101828;
+  --text-muted: #475467;
+  --border: rgba(16, 24, 40, 0.12);
+
+  --brand-50: #eef2ff;
+  --brand-400: #818cf8;
+  --brand-500: #6366f1;
+  --brand-600: #4f46e5;
+  --brand-700: #4338ca;
+
+  --success: #16a34a;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+
+  /* Focus ring */
+  --ring: 0 0 0 3px rgba(99, 102, 241, 0.32);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--text);
+
+  /* Subtle, modern backdrop */
+  background:
+    radial-gradient(1200px 500px at 20% 0%, rgba(99, 102, 241, 0.35), transparent 55%),
+    radial-gradient(900px 520px at 100% 20%, rgba(168, 85, 247, 0.28), transparent 55%),
+    radial-gradient(900px 520px at 40% 100%, rgba(16, 185, 129, 0.18), transparent 60%),
+    linear-gradient(180deg, #070a12, #0b1020 45%, #0b1020);
+  min-height: 100vh;
+  padding: clamp(14px, 2.2vw, 24px);
+}
+
+code {
+  font-family: var(--font-mono);
+}
+
+#root {
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+/* ---------------------------------------------
+   A11y + motion defaults
+   --------------------------------------------- */
+:focus-visible {
+  outline: none;
+  box-shadow: var(--ring);
+}@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
