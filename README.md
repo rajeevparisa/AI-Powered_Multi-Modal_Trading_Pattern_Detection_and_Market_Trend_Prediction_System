@@ -1,6 +1,6 @@
-## AI Trading Decision Engine
+## AI-Powered_Multi-Modal_Trading_Pattern_Detection_and_Market_Trend_Prediction_System
 
-Full-stack project for an **AI-powered trading decision engine**.  
+ 
 It combines a FastAPI backend (models, market structure logic, decision engine) with a React + Vite frontend for uploading chart images / OHLCV CSVs and viewing the final trading decision.
 
 ### Project Structure
@@ -109,26 +109,6 @@ You can adjust this list based on what you want to keep private or out of versio
 
 ---
 
-### How to Upload This Project to GitHub
-
-From the project root (`c:\Users\psych\OneDrive\Desktop\Project - interfacedev`):
-
-1. **Initialize git (first time only):**
-   ```bash
-   git init
-   ```
-2. **Add the project files (including this README):**
-   ```bash
-   git add .
-   git commit -m "Initial commit: AI Trading Decision Engine"
-   ```
-3. **Create a new empty repository on GitHub** (via the GitHub website), e.g. named `ai-trading-decision-engine`.
-4. **Connect your local repo to GitHub and push:**
-   ```bash
-   git remote add origin https://github.com/<your-username>/ai-trading-decision-engine.git
-   git branch -M main
-   git push -u origin main
-   ```
 
 After pushing, GitHub will automatically show this top-level `README.md` on the repository homepage.
 
